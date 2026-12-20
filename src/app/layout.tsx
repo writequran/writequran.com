@@ -3,6 +3,7 @@ import { Inter, Scheherazade_New, Gabriela } from "next/font/google";
 import { Analytics } from '@vercel/analytics/next';
 import { ThemeInitializer } from "@/components/ThemeInitializer";
 import { LanguageProvider } from "@/lib/i18n";
+import AnalyticsWrapper from "../../Analytics";
 import "./globals.css";
 
 const inter = Inter({
@@ -43,6 +44,7 @@ export default function RootLayout({
           {children}
         </LanguageProvider>
         <Analytics />
+        <AnalyticsWrapper />
       </body>
     </html>
   );
